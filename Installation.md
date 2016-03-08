@@ -1,1 +1,0 @@
-TODO: see https://code.google.com/archive/p/nirfast/wikis/Installation.wiki
