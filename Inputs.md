@@ -1,0 +1,1 @@
+TODO: see https://code.google.com/archive/p/nirfast/wikis/Inputs.wiki
